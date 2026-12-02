@@ -17,7 +17,6 @@ Apple Silicon MacBook Pro (Late 2025)
 - cmake
 - delta
 - direnv
-- diskwatch
 - eza
 - fd
 - findutils
@@ -38,7 +37,6 @@ Apple Silicon MacBook Pro (Late 2025)
 - macmon
 - libfido2
 - neovim
-- netwatch
 - nix-direnv
 - nerd-fonts.monaspace
 - nh
@@ -66,7 +64,6 @@ Apple Silicon MacBook Pro (Late 2025)
 - starship
 - strace-macos
 - syncthing
-- syswatch
 - tldr
 - ugrep
 - uutils-coreutils-noprefix
@@ -82,8 +79,6 @@ Apple Silicon MacBook Pro (Late 2025)
 - blame-line-pretty
 - git-hunk
 - gpg-push-pull-keys
-- herdr-machine-toggle
-- herdr-pane-kill
 
 ## Homebrew
 
@@ -91,7 +86,6 @@ Apple Silicon MacBook Pro (Late 2025)
 
 - ffmpeg
 - mole
-- opencode-v2
 - yt-dlp
 
 ### Casks

@@ -6,8 +6,14 @@
 }: let
   cfg = config.zshConfig;
   extras = config.extras.extraPackages;
+  # Needed for Zed to prevent routing loops
+  proxy = "localhost,127.0.0.1,192.168.1.87,192.168.1.180";
 in {
   config = {
+    home.sessionVariables = {
+      "NO_PROXY" = proxy;
+      "no_proxy" = proxy;
+    };
     programs.zsh = {
       enable = true;
       enableCompletion = true;
@@ -81,16 +87,13 @@ in {
           export PATH="$REX_BIN_DIR:$PATH"
         fi
       '';
-      sessionVariables = let
-        proxy = "localhost,127.0.0.1,192.168.1.87,192.168.1.180";
-      in
+      sessionVariables =
         {
           "GIT_AUTO_FETCH_INTERVAL" = 300;
           "TERM" = "xterm-256color";
           "PATH" = "${config.home.homeDirectory}/.local/bin:$PATH";
           # Needed for rustc
           "RUST_SRC_PATH" = "${pkgs.rust.packages.stable.rustPlatform.rustLibSrc}";
-          # Needed for Zed to prevent routing loops
           "NO_PROXY" = proxy;
           "no_proxy" = proxy;
         }

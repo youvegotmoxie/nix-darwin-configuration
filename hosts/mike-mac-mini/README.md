@@ -17,7 +17,6 @@ Apple Silicon Mac Mini (Late 2024)
 - cmake
 - delta
 - direnv
-- diskwatch
 - eza
 - fd
 - findutils
@@ -37,7 +36,6 @@ Apple Silicon Mac Mini (Late 2024)
 - libfido2
 - macmon
 - neovim
-- netwatch
 - nerd-fonts.monaspace
 - nix-direnv
 - nh
@@ -65,7 +63,6 @@ Apple Silicon Mac Mini (Late 2024)
 - starship
 - strace-macos
 - syncthing
-- syswatch
 - tldr
 - ugrep
 - uutils-coreutils-noprefix
@@ -80,8 +77,6 @@ Apple Silicon Mac Mini (Late 2024)
 - blame-line-pretty
 - git-hunk
 - gpg-push-pull-keys
-- herdr-machine-toggle
-- herdr-pane-kill
 
 ## Homebrew
 

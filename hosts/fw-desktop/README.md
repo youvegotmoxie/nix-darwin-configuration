@@ -12,7 +12,6 @@ Framework Desktop.
 - cmake
 - delta
 - direnv
-- diskwatch
 - eza
 - fd
 - findutils
@@ -26,7 +25,6 @@ Framework Desktop.
 - jq
 - lazygit
 - neovim
-- netwatch
 - nix-direnv
 - nh
 - nil
@@ -46,7 +44,6 @@ Framework Desktop.
 - shellcheck
 - smartmontools
 - starship
-- syswatch
 - tldr
 - ugrep
 - uutils-coreutils-noprefix
@@ -63,8 +60,6 @@ Framework Desktop.
 - blame-line-pretty
 - git-hunk
 - gpg-push-pull-keys
-- herdr-machine-toggle
-- herdr-pane-kill
 
 ## Services
 
@@ -72,6 +67,7 @@ Framework Desktop.
 - docker
 - fwupd
 - vnstat
+- tailscale
 
 ## Hardware
 

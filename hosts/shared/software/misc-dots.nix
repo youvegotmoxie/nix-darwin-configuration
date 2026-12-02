@@ -19,6 +19,7 @@
       ".config/raycast/ai/providers.yaml".source = ../dots/raycast_providers.yaml;
       "Library/Application Support/com.mitchellh.ghostty/config".source = ../dots/ghostty_config;
       ".config/rex/init.lua".source = ../dots/rex_init.lua;
+      ".config/yt-dlp/config".source = ../dots/yt_dlp_config;
     })
     # Apple Silicon specific dotfiles
     (lib.mkIf config.extras.extraPackages.appleSiliconOnly.enable {
