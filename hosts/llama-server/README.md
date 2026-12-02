@@ -12,7 +12,6 @@ Custom built AMD machine with ROCm support.
 - cmake
 - delta
 - direnv
-- diskwatch
 - eza
 - fd
 - findutils
@@ -25,7 +24,6 @@ Custom built AMD machine with ROCm support.
 - jq
 - lazygit
 - neovim
-- netwatch
 - nix-direnv
 - nh
 - nil
@@ -39,13 +37,13 @@ Custom built AMD machine with ROCm support.
 - prek
 - python314
 - python314Packages.pip
+- rex
 - ripgrep
 - rocm-smi
 - shfmt
 - shellcheck
 - smartmontools
 - starship
-- syswatch
 - tldr
 - ugrep
 - uutils-coreutils-noprefix
@@ -62,14 +60,14 @@ Custom built AMD machine with ROCm support.
 - blame-line-pretty
 - git-hunk
 - gpg-push-pull-keys
-- herdr-machine-toggle
-- herdr-pane-kill
 
 ## Services
 
 - openssh
 - docker
 - vnstat
+- rex
+- tailscale
 
 ## Hardware
 
