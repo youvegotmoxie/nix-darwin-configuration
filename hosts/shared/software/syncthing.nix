@@ -60,6 +60,7 @@ lib.mkIf config.extras.extraPackages.macOnly.enable {
               cleanoutDays = "30";
             };
           };
+          ignorePatterns = ["node_modules"];
         };
       };
     };
