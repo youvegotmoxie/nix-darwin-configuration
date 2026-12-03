@@ -9,6 +9,7 @@
     rex.url = "https://pkgs.superlogical.com/rex/nix/snapshot.tar.gz";
     nil = {
       url = "github:oxalica/nil";
+      inputs.nixpkgs.follows = "nixpkgs";
     };
     nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
     nix-darwin = {

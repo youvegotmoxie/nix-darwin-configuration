@@ -21,29 +21,6 @@
     builtins.readFile ../scripts/gpg-push-pull-keys.sh
   );
 
-  # Helm v4 is not available in nixpkgs
-  helm4 = pkgs.stdenv.mkDerivation (finalAttrs: {
-    pname = "helm";
-    version = "4.3.0";
-    sourceRoot = ".";
-    src = pkgs.fetchzip {
-      name = finalAttrs.pname;
-      url = "https://get.${finalAttrs.pname}.sh/${finalAttrs.pname}-v${finalAttrs.version}-darwin-arm64.tar.gz";
-      hash = "sha256-0OBOd4kut5wBjSjSHg0JuDygTRwLe46df5Y52D0Zl4k=";
-      stripRoot = false;
-    };
-    installPhase = ''
-      runHook preInstall
-      install -m 0755 -D helm/darwin-arm64/helm $out/bin/helm
-      runHook postInstall
-    '';
-    meta = {
-      description = "Package management for Kubernetes";
-      homepage = "https://helm.sh";
-      mainProgram = finalAttrs.pname;
-    };
-  });
-
   # Not available in nixpkgs
   claws = pkgs.buildGoLatestModule (finalAttrs: {
     pname = "claws";
@@ -115,22 +92,22 @@ in {
         ])
         ++ (lib.optionals cfg.workOnly.enable [
           (pkgs.google-cloud-sdk.withExtraComponents [google-cloud-sdk.components.gke-gcloud-auth-plugin])
-          pkgs.act
-          pkgs.ansible
-          pkgs.ansible-lint
-          pkgs.awscli2
+          act
+          ansible
+          ansible-lint
+          awscli2
           claws
-          pkgs.eks-node-viewer
-          pkgs.go
-          helm4
-          pkgs.krew
-          pkgs.kubecolor
-          pkgs.kubectl
-          pkgs.kubectx
-          pkgs.kubent
-          pkgs.ssm-session-manager-plugin
-          pkgs.stern
-          pkgs.wget
+          eks-node-viewer
+          go
+          kubernetes-helm
+          krew
+          kubecolor
+          kubectl
+          kubectx
+          kubent
+          ssm-session-manager-plugin
+          stern
+          wget
           # Scripts
           ssh-proxy
           tilt-connect
