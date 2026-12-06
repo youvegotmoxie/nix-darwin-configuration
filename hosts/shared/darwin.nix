@@ -91,14 +91,29 @@ in {
     reattach = true;
   };
 
-  # Configure the dock and Finder
+  # Configure the dock, trackpad, appearance, and Finder
   system.defaults = {
     screencapture.location = "/Users/${mainUser}/Desktop/screenshots";
     menuExtraClock.Show24Hour = true;
-    NSGlobalDomain.AppleShowScrollBars = "WhenScrolling";
+    NSGlobalDomain = {
+      AppleInterfaceStyle = "Dark";
+      AppleShowScrollBars = "WhenScrolling";
+    };
     finder = {
       FXRemoveOldTrashItems = true;
       ShowStatusBar = true;
+      ShowPathbar = true;
+    };
+    trackpad = {
+      Clicking = true;
+      TrackpadRotate = true;
+      TrackpadRightClick = true;
+      TrackpadPinch = true;
+      TrackpadThreeFingerDrag = true;
+      TrackpadThreeFingerHorizSwipeGesture = 2;
+      TrackpadThreeFingerVertSwipeGesture = 2;
+      TrackpadTwoFingerDoubleTapGesture = true;
+      TrackpadTwoFingerFromRightEdgeSwipeGesture = 3;
     };
     dock = {
       magnification = true;
