@@ -160,6 +160,7 @@ in {
       "ghostty"
       "orbstack"
       "raycast"
+      "superwhisper"
       "timemachinestatus"
       "youvegotmoxie/homebrew-tap/omlx"
       "zed"

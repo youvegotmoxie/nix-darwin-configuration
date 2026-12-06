@@ -27,7 +27,6 @@
       "halloy"
       "lightcraft"
       "photocraft"
-      "superwhisper"
     ];
     masApps = {
       "Budget Flow Expense Tracker" = 1640091876;
