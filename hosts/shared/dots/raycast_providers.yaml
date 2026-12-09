@@ -3,8 +3,8 @@ providers:
     name: "lemonade.ai"
     base_url: http://192.168.1.180:13305/v1
     models:
-      - id: Qwen3.5-122B-A10B-MTP-GGUF
-        name: "Qwen3.5 122B"
+      - id: Qwen4-35B-A3B-Gufo
+        name: "Qwen4 35B A3B"
         description: "Fast open-source model from Alibaba"
         context: 262144
         provider: openai
