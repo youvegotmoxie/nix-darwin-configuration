@@ -22,6 +22,12 @@ lib.mkIf config.extras.extraPackages.macOnly.enable {
           label = "zed-journal-directory";
           devices = config.extras.syncthingTarget;
         };
+        "${config.home.homeDirectory}/superwhisper" = {
+          id = "superwhisper";
+          path = "${config.home.homeDirectory}/superwhisper";
+          label = "superwhisper";
+          devices = config.extras.syncthingTarget;
+        };
         "${config.home.homeDirectory}/.agents/skills" = {
           id = "zed-skills";
           path = "${config.home.homeDirectory}/.agents/skills";
