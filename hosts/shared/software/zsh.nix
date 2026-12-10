@@ -97,6 +97,9 @@ in {
           "NO_PROXY" = proxy;
           "no_proxy" = proxy;
         }
+        // lib.optionalAttrs extras.macOnly.enable {
+          "SUPERWHISPER_SETTINGS" = "${config.home.homeDirectory}/superwhisper/settings/settings.json";
+        }
         // lib.optionalAttrs cfg.ssh.enable {
           "SSH_AUTH_SOCK" = "${cfg.ssh.socketPath}";
         };
