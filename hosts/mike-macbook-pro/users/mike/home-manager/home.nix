@@ -42,6 +42,14 @@ in {
       path = "${config.home.homeDirectory}/.creds.d/gh_token";
       mode = "0600";
     };
+    secrets.brave_api_key = {
+      path = "${config.home.homeDirectory}/.creds.d/brave_api_key";
+      mode = "0600";
+    };
+    secrets.raycast_mcp_token = {
+      path = "${config.home.homeDirectory}/.creds.d/raycast_mcp_token";
+      mode = "0600";
+    };
   };
 
   home = {

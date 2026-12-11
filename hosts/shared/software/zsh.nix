@@ -83,6 +83,12 @@ in {
         if [ -f ${config.home.homeDirectory}/.creds.d/gh_token ]; then
           export GH_TOKEN="$(cat ${config.home.homeDirectory}/.creds.d/gh_token)"
         fi
+        if [ -f ${config.home.homeDirectory}/.creds.d/brave_api_key ]; then
+          export BRAVE_API_KEY="$(cat ${config.home.homeDirectory}/.creds.d/brave_api_key)"
+        fi
+        if [ -f ${config.home.homeDirectory}/.creds.d/raycast_mcp_token ]; then
+          export RAYCAST_MCP_TOKEN="$(cat ${config.home.homeDirectory}/.creds.d/raycast_mcp_token)"
+        fi
         if [ -n "$REX_BIN_DIR" ]; then
           export PATH="$REX_BIN_DIR:$PATH"
         fi

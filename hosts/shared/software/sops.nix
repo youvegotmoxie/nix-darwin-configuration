@@ -40,4 +40,32 @@
       ProcessType = "Background";
     };
   };
+  launchd.agents.brave-api-key-env = {
+    enable = true;
+    domain = "user";
+    config = {
+      ProgramArguments = [
+        "/bin/sh"
+        "-c"
+        "if [ -f ${config.home.homeDirectory}/.creds.d/brave_api_key ]; then /bin/launchctl setenv BRAVE_API_KEY \"$(cat ${config.home.homeDirectory}/.creds.d/brave_api_key)\"; fi"
+      ];
+      RunAtLoad = true;
+      WatchPaths = ["${config.home.homeDirectory}/.creds.d/brave_api_key"];
+      ProcessType = "Background";
+    };
+  };
+  launchd.agents.raycast-mcp-token-env = {
+    enable = true;
+    domain = "user";
+    config = {
+      ProgramArguments = [
+        "/bin/sh"
+        "-c"
+        "if [ -f ${config.home.homeDirectory}/.creds.d/raycast_mcp_token ]; then /bin/launchctl setenv RAYCAST_MCP_TOKEN \"$(cat ${config.home.homeDirectory}/.creds.d/raycast_mcp_token)\"; fi"
+      ];
+      RunAtLoad = true;
+      WatchPaths = ["${config.home.homeDirectory}/.creds.d/raycast_mcp_token"];
+      ProcessType = "Background";
+    };
+  };
 }
