@@ -176,6 +176,7 @@ in {
       "orbstack"
       "raycast"
       "superwhisper"
+      "fluidvoice"
       "timemachinestatus"
       "youvegotmoxie/homebrew-tap/omlx"
       "zed"
