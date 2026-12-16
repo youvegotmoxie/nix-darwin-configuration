@@ -36,7 +36,6 @@ Apple Silicon MacBook Pro (14", 2026)
 - gnutar
 - go
 - google-cloud-sdk
-- helm4
 - home-manager
 - jdk21_headless
 - jq
@@ -45,6 +44,7 @@ Apple Silicon MacBook Pro (14", 2026)
 - kubectl
 - kubectx
 - kubent
+- kubernetes-helm
 - lazydocker
 - lazygit
 - macmon
@@ -116,6 +116,7 @@ Apple Silicon MacBook Pro (14", 2026)
 - codexbar
 - font-monaspice-nerd-font
 - font-noto-sans-symbols-2
+- fluidvoice
 - ghostty
 - obsidian
 - omlx

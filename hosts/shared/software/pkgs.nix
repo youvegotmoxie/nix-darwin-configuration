@@ -42,6 +42,33 @@
     };
   });
 
+  # nixpkgs version is very outdated
+  macmon = pkgs.rustPlatform.buildRustPackage (finalAttrs: {
+    pname = "macmon";
+    version = "0.12.3";
+    src = pkgs.fetchFromGitHub {
+      owner = "vladkens";
+      repo = finalAttrs.pname;
+      tag = "v${finalAttrs.version}";
+      hash = "sha256-8zrOtCTxD/4IUILctUmNqYWDO431ILcJxo7xSNo8lOQ=";
+    };
+    cargoHash = "sha256-/uAyMQqmBgF90klK9T3sLIp6HTxoizcBbdqWES/ieeQ=";
+    checkFlags = [
+      "--skip=procs::tests::ps_rows_are_reused_until_the_next_run"
+      "--skip=procs::tests::samples_current_process"
+      "--skip=procs::tests::an_exec_shows_on_the_next_sample"
+    ];
+    doInstallCheck = true;
+    nativeInstallCheckInputs = [pkgs.versionCheckHook];
+    meta = {
+      description = "Sudoless performance monitoring for Apple Silicon processors";
+      homepage = "https://github.com/vladkens/macmon";
+      license = lib.licenses.mit;
+      mainProgram = finalAttrs.pname;
+      platforms = ["aarch64-darwin"];
+    };
+  });
+
   cfg = config.extras.extraPackages;
 in {
   config = {

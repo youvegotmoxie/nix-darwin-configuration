@@ -95,8 +95,8 @@ Apple Silicon MacBook Pro (Late 2025)
 - codexbar
 - font-monaspice-nerd-font
 - font-noto-sans-symbols-2
+- fluidvoice
 - ghostty
-- halloy
 - lightcraft
 - omlx
 - orbstack
