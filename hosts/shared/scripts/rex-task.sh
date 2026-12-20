@@ -6,7 +6,7 @@ REX="${REX_BIN_DIR:-}/rex"
 [ -x "$REX" ] || REX="/Applications/Rex.app/Contents/Helpers/Rex Server.rex/Contents/MacOS/rex"
 [ -x "$REX" ] || {
   echo "rex-task: no rex CLI found (set REX_BIN_DIR or install Rex.app)" >&2
-  exit 4
+  exit 1
 }
 
 session=$("$REX" client ls --json | jq -er '
