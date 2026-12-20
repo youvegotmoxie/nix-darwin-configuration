@@ -88,8 +88,6 @@ local function run_task(ctx, args, title, command)
             options = {
                 command = { "sh", "-c", command },
                 cwd     = task_cwd(ctx, args),
-                -- Keep the output around after the command exits; the tab is
-                -- closed by hand.
                 exit    = { on_completion = false },
             },
         },
