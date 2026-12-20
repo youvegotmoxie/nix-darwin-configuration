@@ -2,7 +2,7 @@
   programs.atuin = {
     enable = true;
     daemon = {
-      enable = false;
+      enable = true;
     };
     enableZshIntegration = true;
     flags = [
@@ -17,6 +17,9 @@
       show_preview = false;
       enter_accept = false;
       keymap_mode = "vim-insert";
+      pty_proxy = {
+        enable = true;
+      };
       keymap_cursor = {
         emacs = "blink-block";
         vim_insert = "blink-block";
