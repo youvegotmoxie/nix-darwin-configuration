@@ -110,6 +110,7 @@ local function run_task(ctx, args, title, command)
     return { window_id = win.window_id, block_id = block_id }
 end
 
+-- Nix command group
 local function nix_task(name, title, command)
     rex.action {
         name        = name,
