@@ -79,6 +79,7 @@ Apple Silicon MacBook Pro (Late 2025)
 - blame-line-pretty
 - git-hunk
 - gpg-push-pull-keys
+- rex-task
 
 ## Homebrew
 

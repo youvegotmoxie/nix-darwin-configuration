@@ -77,6 +77,7 @@ Apple Silicon Mac Mini (Late 2024)
 - blame-line-pretty
 - git-hunk
 - gpg-push-pull-keys
+- rex-task
 
 ## Homebrew
 
