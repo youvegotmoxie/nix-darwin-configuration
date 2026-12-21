@@ -4,6 +4,22 @@
   config,
   ...
 }: let
+  rex-shell-progress = pkgs.stdenv.mkDerivation (finalAttrs: {
+    pname = "rex-shell-progress";
+    version = "c13fc96489dece9171fa81f42b4f463acd87de54";
+    src = pkgs.fetchFromGitHub {
+      owner = "bayoudhi";
+      repo = finalAttrs.pname;
+      rev = finalAttrs.version;
+      sha256 = "sha256-NB88sa0WRNE2Sa9a9sYvuVTuv2kIweOLc5uGxfQJCYM=";
+    };
+    installPhase = ''
+      runHook preInstall
+      install -d 0755 $out/share/zsh
+      install -m 0755 shell/rex-shell-progress.zsh $out/share/zsh/rex-shell-progress.zsh
+      runHook postInstall
+    '';
+  });
   cfg = config.zshConfig;
   extras = config.extras.extraPackages;
   # Needed for Zed to prevent routing loops
@@ -91,6 +107,7 @@ in {
         fi
         if [ -n "$REX_BIN_DIR" ]; then
           export PATH="$REX_BIN_DIR:$PATH"
+          source ${rex-shell-progress}/share/zsh/rex-shell-progress.zsh
         fi
       '';
       sessionVariables =
