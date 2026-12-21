@@ -126,7 +126,7 @@ in {
   };
 
   networking = {
-    applicationFirewall.enable = true;
+    applicationFirewall.enable = false;
   };
 
   # Set sysctl to increase addressable GPU memory for oMLX
