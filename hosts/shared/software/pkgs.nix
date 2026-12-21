@@ -20,9 +20,6 @@
   gpg-push-pull-keys = pkgs.writeShellScriptBin "gpg-push-pull-keys" (
     builtins.readFile ../scripts/gpg-push-pull-keys.sh
   );
-  rex-task = pkgs.writeShellScriptBin "rex-task" (
-    builtins.readFile ../scripts/rex-task.sh
-  );
 
   # Not available in nixpkgs
   claws = pkgs.buildGoLatestModule (finalAttrs: {
@@ -114,7 +111,6 @@ in {
         ])
         ++ (lib.optionals cfg.macOnly.enable [
           pam-reattach
-          rex-task
           sops
           yubikey-manager
         ])

@@ -95,7 +95,6 @@ Apple Silicon MacBook Pro (14", 2026)
 - blame-line-pretty
 - gpg-push-pull-keys
 - git-hunk
-- rex-task
 - ssh-proxy
 - tilt-connect
 
