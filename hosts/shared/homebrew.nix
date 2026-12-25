@@ -61,12 +61,12 @@ in {
         "raycast"
         "timemachinestatus"
         "youvegotmoxie/homebrew-tap/omlx"
-        "zed"
       ]
       ++ lib.optionals cfg.laptopOnly.enable [
         "anomalyco/tap/hex"
         "codexbar"
         "fluidvoice"
+        "zed"
       ]
       ++ lib.optionals (cfg.laptopOnly.enable && cfg.personalOnly.enable) [
         "lightcraft"
