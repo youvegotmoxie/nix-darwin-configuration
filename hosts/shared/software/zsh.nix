@@ -107,7 +107,8 @@ in {
         fi
         if [ -n "$REX_BIN_DIR" ]; then
           export PATH="$REX_BIN_DIR:$PATH"
-          source ${rex-shell-progress}/share/zsh/rex-shell-progress.zsh
+          # Disabled until I can fork and rework this to not be annoying
+          # source ${rex-shell-progress}/share/zsh/rex-shell-progress.zsh
         fi
       '';
       sessionVariables =
