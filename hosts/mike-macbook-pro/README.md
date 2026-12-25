@@ -86,6 +86,7 @@ Apple Silicon MacBook Pro (Late 2025)
 
 - ffmpeg
 - mole
+- opencode-v2
 - yt-dlp
 
 ### Casks
@@ -97,6 +98,7 @@ Apple Silicon MacBook Pro (Late 2025)
 - font-noto-sans-symbols-2
 - fluidvoice
 - ghostty
+- hex
 - lightcraft
 - omlx
 - orbstack

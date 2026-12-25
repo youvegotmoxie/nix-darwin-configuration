@@ -92,7 +92,6 @@ Apple Silicon Mac Mini (Late 2024)
 - betterdisplay
 - font-monaspice-nerd-font
 - font-noto-sans-symbols-2
-- fluidvoice
 - ghostty
 - omlx
 - orbstack

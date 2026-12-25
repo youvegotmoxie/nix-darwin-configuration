@@ -17,27 +17,8 @@
   # Only need uv on the work and personal laptops
   environment.systemPackages = [pkgs.uv];
 
-  # Use Homebrew for things not working with nixpkgs on macOS
-  homebrew = {
-    taps = [
-      "anomalyco/tap"
-      "skyhook-io/tap"
-    ];
-    brews = [
-      "anomalyco/tap/opencode-v2"
-      "argocd"
-      "helm-ls"
-      "skyhook-io/tap/radar"
-    ];
-    casks = [
-      "aptakube"
-      "codexbar"
-      "obsidian"
-      "thaw"
-      "transcribex"
-    ];
-    masApps = {
-      "AWS Extend Switch Roles" = 1592710340;
-    };
+  extras.homebrew = {
+    laptopOnly.enable = true;
+    workOnly.enable = true;
   };
 }

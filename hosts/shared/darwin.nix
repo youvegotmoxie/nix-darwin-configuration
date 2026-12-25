@@ -9,6 +9,8 @@
 }: let
   omlxMemory = config.extras.gpuMemory;
 in {
+  imports = [./homebrew.nix];
+
   # Supplied by the mkDarwinHost factory
   nixpkgs.hostPlatform = lib.mkDefault system;
   system.stateVersion = 5;
@@ -139,58 +141,6 @@ in {
       ];
       RunAtLoad = true;
       ProcessType = "Background";
-    };
-  };
-
-  # Use Homebrew for things not working with nixpkgs on macOS
-  homebrew = {
-    enable = true;
-    enableZshIntegration = true;
-    global = {
-      autoUpdate = true;
-    };
-    onActivation = {
-      upgrade = true;
-      cleanup = "zap";
-      extraFlags = ["--force"];
-      extraEnv = {
-        # https://docs.brew.sh/Manpage#environment
-        # https://docs.brew.sh/Tap-Trust
-        HOMEBREW_NO_ANALYTICS = "1";
-        HOMEBREW_NO_ENV_HINTS = "1";
-        HOMEBREW_NO_REQUIRE_TAP_TRUST = "1";
-      };
-    };
-    taps = [
-      "youvegotmoxie/homebrew-tap"
-    ];
-    brews = [
-      "mole"
-    ];
-    casks = [
-      "alcove"
-      "betterdisplay"
-      "font-monaspice-nerd-font"
-      "font-noto-sans-symbols-2"
-      "ghostty"
-      "orbstack"
-      "raycast"
-      "fluidvoice"
-      "timemachinestatus"
-      "youvegotmoxie/homebrew-tap/omlx"
-      "zed"
-    ];
-    masApps = {
-      "Strongbox Password Manager" = 897283731;
-      "Xcode" = 497799835;
-      "Amphetamine" = 937984704;
-      "Refined GitHub" = 1519867270;
-      "Vimari" = 1480933944;
-      "StopTheMadness Pro" = 6471380298;
-      "Wipr 2" = 1662217862;
-      "Dark Reader for Safari" = 1438243180;
-      "Raycast Companion" = 6738274497;
-      "SponsorBlock for Safari" = 1573461917;
     };
   };
 }

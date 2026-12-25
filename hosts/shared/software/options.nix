@@ -32,6 +32,17 @@
         enable = lib.mkEnableOption "extras.extraPackages.minimal" // {default = false;};
       };
     };
+    homebrew = {
+      laptopOnly = {
+        enable = lib.mkEnableOption "extras.homebrew.laptopOnly" // {default = false;};
+      };
+      personalOnly = {
+        enable = lib.mkEnableOption "extras.homebrew.personalOnly" // {default = false;};
+      };
+      workOnly = {
+        enable = lib.mkEnableOption "extras.homebrew.workOnly" // {default = false;};
+      };
+    };
   };
 
   options.gpgConfig = {
