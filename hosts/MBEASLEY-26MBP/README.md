@@ -118,6 +118,7 @@ Apple Silicon MacBook Pro (14", 2026)
 - font-noto-sans-symbols-2
 - fluidvoice
 - ghostty
+- hex
 - obsidian
 - omlx
 - orbstack
