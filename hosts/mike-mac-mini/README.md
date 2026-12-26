@@ -97,7 +97,6 @@ Apple Silicon Mac Mini (Late 2024)
 - orbstack
 - raycast
 - timemachinestatus
-- zed
 
 ### App Store
 
