@@ -15,6 +15,14 @@
       description = "Syncthing device(s) to sync to";
       default = ["mike-mac-mini"];
     };
+    syncthing = {
+      enableOmlxModels = lib.mkEnableOption "extras.syncthing.enableOmlxModels" // {default = false;};
+      omlxModelsTarget = lib.mkOption {
+        type = lib.types.listOf lib.types.str;
+        description = "Syncthing device(s) to sync oMLX models to";
+        default = [];
+      };
+    };
     extraPackages = {
       workOnly = {
         enable = lib.mkEnableOption "extras.extraPackages.workOnly" // {default = false;};
