@@ -1,5 +1,4 @@
 {...}: {
-  # Machine-specific oMLX models folder (declared in the shared syncthing module)
   extras.syncthing = {
     enableOmlxModels = true;
     omlxModelsTarget = ["MBEASLEY-26MBP"];
