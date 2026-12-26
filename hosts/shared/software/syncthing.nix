@@ -74,6 +74,11 @@
         id = "omlx-models";
         devices = config.extras.syncthing.omlxModelsTarget;
       };
+      "${home}/.config/hex" = mkSyncthingFolder {
+        suffix = ".config/hex";
+        id = "hex-config-directory";
+        devices = config.extras.syncthing.omlxModelsTarget;
+      };
     };
 in
   lib.mkIf config.extras.extraPackages.macOnly.enable {
