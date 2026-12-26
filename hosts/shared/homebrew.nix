@@ -63,7 +63,6 @@ in {
         "youvegotmoxie/homebrew-tap/omlx"
       ]
       ++ lib.optionals cfg.laptopOnly.enable [
-        "anomalyco/tap/hex"
         "codexbar"
         "fluidvoice"
         "zed"
