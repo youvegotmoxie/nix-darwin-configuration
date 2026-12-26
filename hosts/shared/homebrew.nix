@@ -38,12 +38,14 @@ in {
       [
         "mole"
       ]
+      ++ lib.optionals cfg.laptopOnly.enable [
+        "anomalyco/tap/opencode-v2"
+      ]
       ++ lib.optionals cfg.personalOnly.enable [
         "ffmpeg"
         "yt-dlp"
       ]
       ++ lib.optionals cfg.workOnly.enable [
-        "anomalyco/tap/opencode-v2"
         "argocd"
         "helm-ls"
         "skyhook-io/tap/radar"
@@ -61,6 +63,7 @@ in {
         "youvegotmoxie/homebrew-tap/omlx"
       ]
       ++ lib.optionals cfg.laptopOnly.enable [
+        "anomalyco/tap/hex"
         "codexbar"
         "fluidvoice"
         "zed"
