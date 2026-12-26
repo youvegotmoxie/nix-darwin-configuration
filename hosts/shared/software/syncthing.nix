@@ -47,6 +47,12 @@
       versioning = true;
     }
     {
+      suffix = ".config/hex";
+      id = "hex-config";
+      label = "hex-config-directory";
+      versioning = true;
+    }
+    {
       suffix = ".config/zed";
       id = "zed-config";
       label = "zed-config-directory";
@@ -72,11 +78,6 @@
       "${home}/.omlx/models" = mkSyncthingFolder {
         suffix = ".omlx/models";
         id = "omlx-models";
-        devices = config.extras.syncthing.omlxModelsTarget;
-      };
-      "${home}/.config/hex" = mkSyncthingFolder {
-        suffix = ".config/hex";
-        id = "hex-config-directory";
         devices = config.extras.syncthing.omlxModelsTarget;
       };
     };
