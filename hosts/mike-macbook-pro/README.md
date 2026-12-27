@@ -102,7 +102,6 @@ Apple Silicon MacBook Pro (Late 2025)
 - lightcraft
 - omlx
 - orbstack
-- photocraft
 - raycast
 - timemachinestatus
 - zed

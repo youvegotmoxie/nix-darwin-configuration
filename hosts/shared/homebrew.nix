@@ -70,7 +70,6 @@ in {
       ]
       ++ lib.optionals (cfg.laptopOnly.enable && cfg.personalOnly.enable) [
         "lightcraft"
-        "photocraft"
       ]
       ++ lib.optionals cfg.workOnly.enable [
         "aptakube"
