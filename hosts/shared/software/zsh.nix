@@ -76,7 +76,6 @@ in {
           mv = "mv -v";
           nix = "nix --option access-tokens github.com=$(gh auth token)";
           nomsh = "nom-shell";
-          oc = "opencode";
           rm = "rm -v";
           sudo = "nocorrect sudo";
           tldr = "nocorrect tldr";
@@ -88,6 +87,7 @@ in {
           # Work only aliases
           dive = "docker run -it --rm  -v /var/run/docker.sock:/var/run/docker.sock wagoodman/dive";
           btcm = "better-commits";
+          oc = "opencode";
           properties-converter = "python ~/bitbucket/platops/platops-utils/bin/properties-converter.py";
           renovate = "docker run --rm -v $(pwd):/usr/src/app -e LOG_LEVEL=debug renovate/renovate --platform=local --dry-run=lookup --repository-cache=enabled";
         });
