@@ -47,6 +47,12 @@
       versioning = true;
     }
     {
+      suffix = ".config/hex";
+      id = "hex-config";
+      label = "hex-config-directory";
+      versioning = true;
+    }
+    {
       suffix = ".config/zed";
       id = "zed-config";
       label = "zed-config-directory";
