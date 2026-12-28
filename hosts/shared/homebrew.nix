@@ -69,6 +69,7 @@ in {
         "zed"
       ]
       ++ lib.optionals cfg.miniOnly.enable [
+        "osaurus"
         "tailscale-app"
       ]
       ++ lib.optionals (cfg.laptopOnly.enable && cfg.personalOnly.enable) [
