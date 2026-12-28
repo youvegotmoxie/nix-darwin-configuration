@@ -34,6 +34,11 @@ in {
     ssh.socketPath = "${config.home.homeDirectory}/.gnupg/S.gpg-agent.ssh";
   };
 
+  # Scope this to home-manager for opencode.nix
+  extras.homebrew = {
+    laptopOnly.enable = true;
+  };
+
   # See shared/software/sops.nix for Launchd configuration
   # if secrets are needed outside of the shell environment
   sops = {
