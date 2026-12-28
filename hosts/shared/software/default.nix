@@ -12,6 +12,7 @@
     ./options.nix
     ./pass.nix
     ./pkgs.nix
+    ./opencode.nix
     # sops.nix is Darwin-specific and is imported via mkDarwinHost in flake.nix
     # Re-enable here once the Linux key path / launchd is figured out
     # ./sops.nix
