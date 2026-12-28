@@ -68,6 +68,9 @@ in {
         "fluidvoice"
         "zed"
       ]
+      ++ lib.optionals cfg.miniOnly.enable [
+        "tailscale-app"
+      ]
       ++ lib.optionals (cfg.laptopOnly.enable && cfg.personalOnly.enable) [
         "lightcraft"
       ]

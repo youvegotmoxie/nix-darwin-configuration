@@ -41,6 +41,9 @@
       };
     };
     homebrew = {
+      miniOnly = {
+        enable = lib.mkEnableOption "extras.homebrew.miniOnly" // {default = false;};
+      };
       laptopOnly = {
         enable = lib.mkEnableOption "extras.homebrew.laptopOnly" // {default = false;};
       };
