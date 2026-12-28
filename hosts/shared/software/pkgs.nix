@@ -45,14 +45,14 @@
   # nixpkgs version is very outdated
   macmon = pkgs.rustPlatform.buildRustPackage (finalAttrs: {
     pname = "macmon";
-    version = "0.12.3";
+    version = "0.13.0";
     src = pkgs.fetchFromGitHub {
       owner = "vladkens";
       repo = finalAttrs.pname;
       tag = "v${finalAttrs.version}";
-      hash = "sha256-8zrOtCTxD/4IUILctUmNqYWDO431ILcJxo7xSNo8lOQ=";
+      hash = "sha256-c5p26gcK+AaZcnseU02h9Kynz4xPlvNt+fyPH1bMEDg=";
     };
-    cargoHash = "sha256-/uAyMQqmBgF90klK9T3sLIp6HTxoizcBbdqWES/ieeQ=";
+    cargoHash = "sha256-OL47LMVw1tSY5nbUF600pgiDNk+zqy9RUlfgVxX+pbY=";
     checkFlags = [
       "--skip=procs::tests::ps_rows_are_reused_until_the_next_run"
       "--skip=procs::tests::samples_current_process"
