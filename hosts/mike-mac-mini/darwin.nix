@@ -8,5 +8,8 @@
     "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBEYIXq13etALqDfIy65S1UWM5uZf9mIMmxV1zP5l1b5uYco4Q+WdkuvlpY1BrmC4m3SQ7NLTP87dtPBZgdWv0qg= rex@iPhone"
   ];
 
-  extras.homebrew.personalOnly.enable = true;
+  extras.homebrew = {
+    personalOnly.enable = true;
+    miniOnly.enable = true;
+  };
 }
