@@ -31,7 +31,6 @@ Apple Silicon MacBook Pro (Late 2025)
 - home-manager
 - jdk21_headless
 - jq
-- k0sctl
 - lazydocker
 - lazygit
 - macmon
