@@ -79,6 +79,7 @@ in {
         "obsidian"
         "thaw"
         "transcribex"
+        "yogurt"
       ];
     masApps =
       {
